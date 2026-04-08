@@ -50,3 +50,4 @@ git pull
 sair
 clean
 exit
+nano vqe_portfolio.py
